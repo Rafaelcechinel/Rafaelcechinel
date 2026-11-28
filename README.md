@@ -10,7 +10,7 @@ Automação de processos · Inteligência Artificial · Chatbots · Desenvolvime
 🛠️ Tecnologias
 <p align="left"> <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,vue,html,css,tailwind,python,php,postgres,supabase,docker,git,linux&theme=dark&perline=15" /> </p>
 
-IA & Automação: n8n · OpenAI · ElevenLabs
+IA & Automação: n8n · API 
 
 📊 GitHub
 <p align="center"> <img height="160" src="https://github-readme-stats.vercel.app/api?username=Rafaelcechinel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" /> <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafaelcechinel&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" /> </p>
